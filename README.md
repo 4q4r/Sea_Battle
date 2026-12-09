@@ -54,7 +54,7 @@ Run the script from the project directory: `main.py` opens [`start.gif`](start.g
 | One-file game | `main.py` | Intro, fleet placement, turn loop, and result check all live in a single ~11 KB script. |
 | 10×10 board | `main.py` | Four NumPy `int` arrays — `user`, `bot`, `user_attack`, `bot_attack` — hold both fleets and both firing grids. |
 | Seven-ship fleet | `main.py` | Each side gets 7 ships of one cell; placement rejects any cell that touches an existing ship. |
-| Coloured console | `main.py` | colorama paints prompts green, hits red, and results cyan on a Windows console. |
+| Coloured console | `main.py` | colorama paints prompts green, the block banner red, and hit/miss lines cyan on a Windows console. |
 | ASCII intro | `main.py`, `start.gif` | A 600×200 GIF is opened with Pillow, each frame is matched glyph-by-glyph to ASCII characters, and the animation is printed twice before setup. |
 | Random bot | `main.py` | The opponent scatters its fleet with `random.randrange` and fires at a uniformly random cell each turn. |
 | Dependency helper | `setup.py` | A plain script that shells out to `pip install numpy colorama pillow` — convenient, but not a setuptools manifest. |
